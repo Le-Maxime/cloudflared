@@ -4,7 +4,7 @@
 
 Tested on Keenetic Viva (KN-1910)
 
-Current version `2026.11.2`
+Current version `2026.12.0`
 
 Builded with Go `1.27.4`
 
